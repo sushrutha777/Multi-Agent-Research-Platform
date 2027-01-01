@@ -1,4 +1,4 @@
-# 🚀 Autonomous Multi-Agent Research Platform
+# Autonomous Multi-Agent Research Platform
 
 A production-grade, distributed multi-agent research and synthesis platform built with **LangGraph**, **FastAPI**, **Redis Streams**, and **React**. It accepts complex research queries, coordinates specialized autonomous agents to gather real-time evidence across live web tools (**Tavily AI Search** and **Wikipedia**), cross-examines findings with an adversarial critic agent, and streams progress live to the client via **WebSockets**.
 
